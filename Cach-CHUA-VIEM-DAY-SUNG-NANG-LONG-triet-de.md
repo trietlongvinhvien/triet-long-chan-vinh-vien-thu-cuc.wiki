@@ -31,3 +31,4 @@ Dùng dầu dừa để bôi lên các vùng da bị bệnh mỗi ngày cũng l�
 
 Đặc biệt cách điều trị dày sừng nang lông, bạn cũng có thể dùng 1 số loại sữa tắm dịu nhẹ phù hợp với làn da của mình để vệ sinh da sạch sẽ và dưỡng ẩm cho da.
 NGuồn xem thêm triệt lông vĩnh viễn : [https://refind.com/alex-phan](https://refind.com/alex-phan)
+Bạn đang xem: [Cách chữa viêm dày sừng nang lông hiệu quả](https://github.com/trietlongvinhvien/triet-long-chan-vinh-vien-thu-cuc/wiki/Cach-CHUA-VIEM-DAY-SUNG-NANG-LONG-triet-de)
