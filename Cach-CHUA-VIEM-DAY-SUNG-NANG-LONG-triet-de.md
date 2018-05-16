@@ -1,4 +1,4 @@
-**Theo y khoa thì bệnh dày sừng nang lông là 1 căn bệnh da liễu mãn tính xuất hiện ở đối tượng vị thành niên và những người ở tuổi trưởng thành. Để chữa được căn bệnh dày sừng nang lông này, bạn phải phối kết hợp các loại thuốc để chăm sóc dà và song song là việc chữa được bệnh tâm lý thoải mái, không bị tự ti, khi bệnh nhân kiên trì chữa trị sẽ cho ra kết quả tốt. Sau đây là những cách chữa trị bệnh viêm dày sừng nang lông hiệu quả mà khá đơn giản.**
+**Theo y khoa thì bệnh dày sừng nang lông là 1 căn bệnh da liễu mãn tính xuất hiện ở đối tượng vị thành niên và những người ở tuổi trưởng thành. Để chữa được căn bệnh dày sừng nang lông này, bạn phải phối kết hợp các loại thuốc để chăm sóc dà và song song là việc chữa được bệnh tâm lý thoải mái, không bị tự ti, khi bệnh nhân kiên trì chữa dày sừng nang lông sẽ cho ra kết quả tốt. Sau đây là những cách chữa viêm dày sừng nang lông hiệu quả mà khá đơn giản.**
 >>> **CLICK **để xem chi tiết **BÀI VIẾT** tại:_ [chữa dày sừng nang lông](https://trietlongchan.vn/chua-viem-day-sung-nang-long/)_ hiệu quả tại Thu Cúc <<<
 
 **1. Các triệu chứng của căn bệnh dày sừng nang lông**
@@ -25,9 +25,9 @@ Những bệnh nhân bị bệnh cũng cần phải hạn chế và từ bỏ đ
 -	Dùng các cách chữa dày sừng nang lông từ tự nhiên tại nhà
 Có vô số cách để điều trị bệnh dày sừng nang lông bằng thiên nhiên đơn giản mà hiệu quả sẽ giúp cho tình trạng bệnh được giảm đi đáng kể, các lớp sừng trên vùng da mất dần đi, da mềm mại hơn và không bị viêm đỏ nữa. Những cách làm để chữa dày sừng nang lông phổ biến nhất đó là:
 
-Dùng nước chanh phối hợp với một ít mật ong để tạo thành một hỗn hợp sau đó bôi lên vùng da đang bị dày sừng nang lông. Dùng 2 – 3 lần 1 tuần và kiên nhẫn bệnh nhân sẽ thấy thuyên giảm hẳn bằng các biểu hiện bệnh và dưỡng da mềm mại, trắng tự nhiên. Hỗn hợp Chanh và mật ong đều là 2 loại nguyên liệu có công dụng kháng khuẩn, chống viêm nhiễm cũng như chăm sóc da vô cùng hiệu quả, an toàn.
+Dùng nước chanh phối hợp với một ít mật ong để tạo thành một hỗn hợp sau đó bôi lên vùng da đang bị dày sừng nang lông để **chữa viêm dày sừng nang lông** . Dùng 2 – 3 lần 1 tuần và kiên nhẫn bệnh nhân sẽ thấy thuyên giảm hẳn bằng các biểu hiện bệnh và dưỡng da mềm mại, trắng tự nhiên. Hỗn hợp Chanh và mật ong đều là 2 loại nguyên liệu có công dụng kháng khuẩn, chống viêm nhiễm cũng như chăm sóc da vô cùng hiệu quả, an toàn.
 
 Dùng dầu dừa để bôi lên các vùng da bị bệnh mỗi ngày cũng là phương pháp tự nhiên vô cùng đơn giản để chữa được bệnh dày sừng nang lông hiệu quả.
 
-Đặc biệt, bạn cũng có thể dùng 1 số loại sữa tắm dịu nhẹ phù hợp với làn da của mình để vệ sinh da sạch sẽ và dưỡng ẩm cho da.
+Đặc biệt cách điều trị dày sừng nang lông, bạn cũng có thể dùng 1 số loại sữa tắm dịu nhẹ phù hợp với làn da của mình để vệ sinh da sạch sẽ và dưỡng ẩm cho da.
 NGuồn xem thêm triệt lông vĩnh viễn : [https://refind.com/alex-phan](https://refind.com/alex-phan)
